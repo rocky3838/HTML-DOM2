@@ -1,0 +1,42 @@
+<html>
+
+<head>
+
+    <title>DOM 2</title>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1 id="heading">Welcome</h1>
+
+        <p>Hello how are you? Hope you are doing great!!!</p>
+
+    </header>
+
+    <p>lets dive into the world of outer space !!</p>
+
+</body>
+
+
+<script>
+
+    let div = document.createElement("div");
+    div.id = "paragraph";
+
+    div.classname = "alert";
+
+    div.innerHTML = "Outer space is the vast, seemingly infinite expanse beyond Earth's atmosphere, where there is no air, very low pressure, and countless celestial objects like stars, planets, moons, and galaxies. It is a vacuum that begins at the Kármán line, about 100 kilometers (62 miles) above sea level, and extends outward into the universe. Outer space is characterized by extreme temperatures, radiation, and microgravity, making it a unique environment for scientific exploration and discovery.";
+
+    document.body.append(div);
+
+    let heading = document.getElementById("heading");
+    heading.innerHTML = "&#128512";
+
+    document.querySelector("header").innerHTML = "<strong>Welcome to DOM</strong>";
+
+</script>
+
+</html>
